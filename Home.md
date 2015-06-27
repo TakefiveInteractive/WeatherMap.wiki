@@ -1,3 +1,3 @@
-Welcome to the Weather-Map-Take-Five-Interactive wiki!
+Welcome to the WeatherMap wiki!
 
-For set up Google's API: https://code.google.com/apis/console
+For setting up Google's API: https://code.google.com/apis/console
