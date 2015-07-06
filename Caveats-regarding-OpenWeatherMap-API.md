@@ -39,5 +39,6 @@ OpenWeatherMap returns temperatures either in Celsius or Kelvin. There is no ind
 
 ## Incorrect Geo-info in Europe and Asia
 City data was taken from OpenWeatherMap API. We received complaints from Russian customers saying that it provided them with wrong city information. Similar problems happened in China. Below are some relevant screenshots.
+
 <img src="http://ww1.sinaimg.cn/large/ac146615gw1ett30wma25j20hs0vkjt0.jpg" width="288" height="495"/>
 <img src="http://ww2.sinaimg.cn/large/ac146615gw1ett3f0684vj20hs0vk41d.jpg" width="288" height="495"/>
