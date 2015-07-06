@@ -3,6 +3,7 @@
 OpenWeatherMap returns temperatures either in Celsius or Kelvin. There is no indication of which unit is currently in effect and the API does not document this inconsistency. Examples are:
 ```js
 // http://api.openweathermap.org/data/2.5/weather?q=London,uk
+// Archive: http://web.archive.org/web/20150315104056/http://api.openweathermap.org/data/2.5/weather?q=London,uk
 {
     "main": {
         "temp": 285.55,    // Kelvin
@@ -16,6 +17,7 @@ OpenWeatherMap returns temperatures either in Celsius or Kelvin. There is no ind
 ```
 ```js
 // http://api.openweathermap.org/data/2.5/box/city?bbox=12,32,15,37
+// Archive: http://web.archive.org/web/20150706053457/http://api.openweathermap.org/data/2.5/box/city?bbox=12,32,15,37
 {
     ...
     "list": [{
