@@ -39,5 +39,5 @@ OpenWeatherMap returns temperatures either in Celsius or Kelvin. There is no ind
 
 ## Incorrect Geo-info in Europe and Asia
 
-<img src="http://ww1.sinaimg.cn/large/ac146615gw1ett30wma25j20hs0vkjt0.jpg" width="320" height="550"/>
-<img src="http://ww2.sinaimg.cn/large/ac146615gw1ett3f0684vj20hs0vk41d.jpg" width="320" height="550"/>
+<img src="http://ww1.sinaimg.cn/large/ac146615gw1ett30wma25j20hs0vkjt0.jpg" width="288" height="495"/>
+<img src="http://ww2.sinaimg.cn/large/ac146615gw1ett3f0684vj20hs0vk41d.jpg" width="288" height="495"/>
