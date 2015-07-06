@@ -1,4 +1,4 @@
-## Temperature Unit Inconsistencies
+## Temperature unit inconsistencies
 
 OpenWeatherMap returns temperatures either in Celsius or Kelvin. There is no indication of which unit is currently in effect and the API does not document this inconsistency. Examples are:
 ```js
