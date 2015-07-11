@@ -1,0 +1,1 @@
+GoogleMap and AMap has compatibility problem. Adding them both in a project will result in compile error.
